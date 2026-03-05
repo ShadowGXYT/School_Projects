@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starter Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Build Fast with Python + Web Basics</h1>
+      <p>A lightweight starter using Flask, HTML, CSS, and JavaScript.</p>
+      <button id="themeBtn" type="button">Toggle Theme</button>
+    </header>
+
+    <main class="content">
+      <section class="card">
+        <h2>About</h2>
+        <p>
+          This page is rendered by Python, styled with CSS, and enhanced with a small amount of JavaScript.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Contact Form</h2>
+        <form id="contactForm">
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Send</button>
+        </form>
+        <p id="formStatus" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>
